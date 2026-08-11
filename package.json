@@ -25,10 +25,11 @@
     "@googlemaps/react-wrapper": "^1.1.35",
     "@refinedev/antd": "^6.0.3",
     "@refinedev/cli": "^2.16.52",
-    "@refinedev/core": "^5.1.0",
+    "@refinedev/core": "^5.0.12",
     "@refinedev/kbar": "2.0.1",
     "@refinedev/react-router": "^2.0.4",
     "@refinedev/simple-rest": "^6.0.1",
+    "@tanstack/react-query": "^5.101.4",
     "@uiw/react-md-editor": "^4.0.8",
     "antd": "^5.23.0",
     "antd-style": "^3.6.1",
@@ -58,7 +59,7 @@
     "@types/react-input-mask": "^3.0.1",
     "@vitejs/plugin-react": "^4.2.1",
     "typescript": "^5.8.3",
-    "vite": "^5.4.15"
+    "vite": "^8.2.1"
   },
   "engines": {
     "node": ">=20"
